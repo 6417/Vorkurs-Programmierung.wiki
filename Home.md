@@ -1,0 +1,1 @@
+Willkommen im Fridolins Robotik Java Vorkurs.

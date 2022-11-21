@@ -3,6 +3,8 @@
 
 All unser Code befindet sich unter ```https://github.com/6417```
 
+<br/>
+
 ### **Processing:**
 
 [Processing](https://processing.org/) ist eine Programmierumgebung und eine Programmiersprache. Die Sprache basiert auf Java und eignet durch seine Simplifizierung sich gut, um Java er- und kennenzulernen.
@@ -10,7 +12,11 @@ Ein Vorteil von Processing ist, dass es eine Vielzahl von Libraries im Hintergru
 Processing ist ebenfalls supernützlich, wenn man was zeichnen möchte, denn es ist primär dafür aufgebaut.
 Es ist jedoch nicht exakt wie Java. Man muss zum bespiel eine Datei nicht gleich aufbauen.
 
+<br/>
+
 ### **Java:**
+
+<br/>
 
 ### **Projektarbeit Processing: TicTacToe**
 
@@ -356,7 +362,7 @@ Die Funktion soll -1 zurückgeben, wenn man weiterspielen kann, 0, wenn Kreis ge
 
 <br/>
 
-## **Session 2**
+<!-- ## **Session 2**
 
 ### **WPILib:**
 
@@ -376,4 +382,4 @@ Die Funktion soll -1 zurückgeben, wenn man weiterspielen kann, 0, wenn Kreis ge
 
 - Encoder
 - Follow
-- ...
+- ... -->

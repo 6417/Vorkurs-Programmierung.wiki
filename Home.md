@@ -1,6 +1,6 @@
 <div align="center">
 
-![logo](https://github.com/6417/Vorkurs-Programmierung/blob/develop/util/logo.png)
+![logo](https://github.com/6417/Vorkurs-Programmierung/blob/feature/wiki/util/logo.png)
 
 ---
 <br/>

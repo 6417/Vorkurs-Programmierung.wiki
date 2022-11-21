@@ -6,7 +6,7 @@ All unser Code befindet sich unter ```https://github.com/6417```
 **Processing:**
 
 [Processing](https://processing.org/) ist eine Programmierumgebung und eine Programmiersprache. Die Sprache basiert auf Java und eignet durch seine simplifizierung sich gut um Java er- und kennenzulernen.
-Ein Vorteil von Processing ist, dass es eine Vielzahl von Librarys im Hintergrund mitinstalliert hat und so man sich weniger gedanken machen muss wärend dem Programmieren.
+Ein Vorteil von Processing ist, dass es eine Vielzahl von Libraries im Hintergrund mitinstalliert hat und so man sich weniger gedanken machen muss wärend dem Programmieren.
 Processing ist ebenfalls super nützlich wenn man was zeichnen möchte, denn es ist primär dafür aufgebaut.
 Es ist jedoch nicht exakt wie Java. Man muss zum bespiel eine Datei nicht gleich aufbauen.
 
@@ -80,7 +80,7 @@ public class GameHandler {
   ...
 }
 ```
-Hier findet man die einzige Funktion in der Klasse die Gross geschrieben wird. Es ist der Konstruktor, deshalb heisst dieser genau gleich wie die Klasse. Mit diesem Wird der Spielhandhaber erstellt und initiallisiert alles was er für seine Funktion braucht.
+Hier findet man die einzige Funktion in der Klasse die Gross geschrieben wird. Es ist der Konstruktor, deshalb heisst dieser genau gleich wie die Klasse. Mit diesem wird der Spielhandhaber erstellt und initiallisiert alles was er für seine Funktion braucht.
 
 ```processing
 public class GameHandler {

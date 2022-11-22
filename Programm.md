@@ -1,7 +1,7 @@
 ## **Session 1**
 ### **GitHub:**
 
-Auf Github können wir unser Code speichern und verwalten. All unser Code befindet sich unter ```https://github.com/6417```. Einzelne Projekte, wie z.B. dieser Vorkurs werden in einzelne Repositories unterteilt. Jedes dieser Repositories wird mit Git verwaltet. Dazu aber am 3ten Tag noch mehr dazu. Wichitg ist: ihr könnt den Code als .zip auf dieser Homepage herunterladen um damit zu arbeiten.
+Auf Github können wir unser Code speichern und verwalten. All unser Code befindet sich unter https://github.com/6417. Einzelne Projekte, wie z.B. dieser Vorkurs werden in einzelne Repositories unterteilt. Jedes dieser Repositories wird mit Git verwaltet. Dazu aber am 3ten Tag noch mehr dazu. Wichitg ist: ihr könnt den Code als .zip auf dieser Homepage herunterladen um damit zu arbeiten.
 
 <br/>
 
@@ -18,7 +18,7 @@ Es ist jedoch nicht exakt wie Java. Man muss zum bespiel eine Datei nicht gleich
 
 Um ein Programm zu schreiben wird eine Sprache benötigt, welcher der Computer verstehen kann. Einige haben möglicherweise in der Schule bereits ymit Python gearbeitet oder im Arduino Vorkurs C++ kennengelernt. Um die Fridolins Robotik Robter zu Programmieren verwenden wir Java. Dies ist eine Objektorientierte Sprache welche sehr gut geeignet ist um für externe Systeme zu programmieren. Doch was bedeutet Objektorientiert? Wir machen am 2ten Tag eine kurze Einführung.
 
-Verschiedene Sprachen verwenden unterschiedlichen Syntax. Um den Java Syntax zu lernen gibt es gute Ressourcen im Internet: ```https://www.w3schools.com/java/default.asp```
+Verschiedene Sprachen verwenden unterschiedlichen Syntax. Um den Java Syntax zu lernen gibt es gute Ressourcen im Internet: https://www.w3schools.com/java/default.asp
 
 Für den Start wichtig sind:
 

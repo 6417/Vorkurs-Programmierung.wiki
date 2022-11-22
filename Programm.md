@@ -1,7 +1,7 @@
 ## **Session 1**
 ### **GitHub:**
 
-All unser Code befindet sich unter ```https://github.com/6417```
+Auf Github können wir unser Code speichern und verwalten. All unser Code befindet sich unter ```https://github.com/6417```. Einzelne Projekte, wie z.B. dieser Vorkurs werden in einzelne Repositories unterteilt. Jedes dieser Repositories wird mit Git verwaltet. Dazu aber am 3ten Tag noch mehr dazu. Wichitg ist: ihr könnt den Code als .zip auf dieser Homepage herunterladen um damit zu arbeiten.
 
 <br/>
 
@@ -16,6 +16,37 @@ Es ist jedoch nicht exakt wie Java. Man muss zum bespiel eine Datei nicht gleich
 
 ### **Java:**
 
+Um ein Programm zu schreiben wird eine Sprache benötigt, welcher der Computer verstehen kann. Einige haben möglicherweise in der Schule bereits ymit Python gearbeitet oder im Arduino Vorkurs C++ kennengelernt. Um die Fridolins Robotik Robter zu Programmieren verwenden wir Java. Dies ist eine Objektorientierte Sprache welche sehr gut geeignet ist um für externe Systeme zu programmieren. Doch was bedeutet Objektorientiert? Wir machen am 2ten Tag eine kurze Einführung.
+
+Verschiedene Sprachen verwenden unterschiedlichen Syntax. Um den Java Syntax zu lernen gibt es gute Ressourcen im Internet: ```https://www.w3schools.com/java/default.asp```
+
+Für den Start wichtig sind:
+
+**Kommentare:**
+
+```java
+// Dies ist ein Java Kommentar
+```
+**If statement:**
+
+``` java
+if(Bedingung) {
+    // bliblablub
+} else if(Bedingung) {
+    // bliblablub
+} else {
+    //bliblablub
+}
+```
+
+**Funktionen:**
+
+``` java
+void func(int param) {
+    // Funktionscode
+}
+```
+
 <br/>
 
 ### **Projektarbeit Processing: TicTacToe**
@@ -24,7 +55,7 @@ Es ist jedoch nicht exakt wie Java. Man muss zum bespiel eine Datei nicht gleich
 
 Schauen wir uns zuerst das TicTacToe.pde an. 
 
-```processing
+```java
 int sizeField = 600;
 GameHandler Game;
 
@@ -39,7 +70,7 @@ void setup() {
 
 Diese Zeilen werden nur einmal ausgeführt. Denn sie setzten unsere Variablen und erstellen das Spielfeldfenster.
 
-```processing
+```java
 void draw() {
     Game.update();
 }
@@ -49,7 +80,7 @@ Hingegen diese Funktion ist eine Dauerschlaufe. Alles, was in dieser Funktion st
 
 Als nächstes schauen wir uns die GameHandler.pde Datei an.
 
-```processing
+```java
 public class GameHandler {
     //Spiel-Variabeln
     private int sizeField;
@@ -74,7 +105,7 @@ Zum Anfang erkennt, man das die hier erstellte Klasse gleich heisst wie die Date
 Man sieht, ein sogenannter Schönheitsabstand hilft sehr beim Lesen vom Code.
 
 
-```processing
+```java
 public class GameHandler {
     ...
 
@@ -91,7 +122,7 @@ public class GameHandler {
 ```
 Hier findet man die einzige Funktion in der Klasse die gross geschrieben wird. Es ist der Konstruktor, deshalb heisst dieser genau gleich wie die Klasse. Mit diesem wird der Spielhandhaber erstellt und initialisiert alles, was er für seine Funktion braucht.
 
-```processing
+```java
 public class GameHandler {
     ...
 
@@ -115,7 +146,7 @@ public class GameHandler {
 
 Diese zwei Funktionen zeichnen je ein Kreis und ein Kreuz in der Farbe Weiss. Dies in das Feld welches durch den Parameter _int[] pos_, welches ein Array mit 2 Inhalten ist. Der erste Inhalt ist die X-Position und der zweite ist die Y-Position in welchem Feld man geklickt hat und somit diese Zeichen gezeichnet werden sollen.
 
-```processing
+```java
 public class GameHandler {
     ...
 
@@ -179,7 +210,7 @@ Die zweite macht das gleiche einfach bei den Diagonalen.
 
 Die Funktion _sumOfArray(int[] array)_ berechnet die Summe von allen Elementen der Liste.
 
-```processing
+```java
 public class GameHandler {
     ...
 
@@ -204,7 +235,7 @@ public class GameHandler {
 Diese Funktion überzeichnet das Spielfeld und zeigt an was das Resultat des Spieles war. Dies anhand der Nachricht, die als Parameter übergeben wird. 
 Darunter wird eine Box gezeichnet, in der _Replay_ steht.
 
-```processing
+```java
 public class GameHandler {
     ...
 
@@ -228,7 +259,7 @@ In dieser Funktion wird das Spielfeld gezeichnet und auf null gestellt.
 
 Als nächstes schauen wir uns die EventHandler.pde Datei an.
 
-```processing
+```java
 public class EventHandler {
     int sizeField;
     float[] sizesOfReplay;
@@ -244,7 +275,7 @@ public class EventHandler {
 
 Hier wird eine Klasse welche Inputs handhaben wird erstellt. Dafür werden zwei Variablen vom GameHandler übergeben.
 
-```processing
+```java
 public class EventHandler {
     ...
     
@@ -282,7 +313,7 @@ Die erste Zahl ist die Spalte des Feldes und die zweite ist die Zeile.
 Wenn die Maus nicht gedrückt wird, wird diese Liste zurückgegeben:
 - {-1, -1}
 
-```processing
+```java
 public class EventHandler {
     ...
     

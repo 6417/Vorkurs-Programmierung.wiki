@@ -393,19 +393,67 @@ Die Funktion soll -1 zurückgeben, wenn man weiterspielen kann, 0, wenn Kreis ge
 
 <br/>
 
-<!-- ## **Session 2**
+ ## **Session 2**
 
-### **WPILib:**
+ ### **Objektorientiertes Programmieren**
+
+Ein Roboter kann bis zu 16 Motoren verwenden. Die Motoren sind in der Anwendung zwar verschieden, jedoch jeder Motor ist selber gleich aufgebaut. Beim Objektorientierten Programmieren machen wir uns genau dies zunutzte. Der Code wie ein Motor angesteuert wird müssen wir nur einmal schreiben. Schliesslich sind ja alle Motoren gleich. Und anschliessend erstellen wir jedes mal wenn wir einen Motor im Code benötigen ein Objekt von diesem Motor. Alles was ein Objet machen kann, definieren wir in einer Klasse. Diese hat folgende Struktur:
+```java
+public class Motor {
+    public Motor() {
+        // Dies ist der Konstruktor
+    }
+
+    void func() {
+        // Dies ist eine Funktion welche jedes Objekt dieser Klasse ausführen können soll.
+    }
+}
+```
+Im obigen Code seht ihr einen Konstruktor. Dieser wird immer aufgerufen, genau dann wenn ein Objekt der Klasse erstellt wird. Er gibt und die Möglichkeit einige Parameter, welche Objketabhängig der Klasse zu überreichen. So wird z.B. bei einem Motor jeweils die Anschlussnummer benötigt. Ein Beispiel für eine Funktion unserer Motorenklasse wäre das Ein- und Ausschalten. Nun seht ihr weshalb Objekte so praktisch sind. Der Code zum Ein- und Ausschalten wird nur einmal geschrieben. Jeder Motor brauch den Code aber individuell. Wir möchten nicht jedes mal alle Motoren zusammen Ein- oder Ausschalten. Deshalb machen wir **unabhängige** Objekte für jeden unserer Motoren aus derselben Klasse, mit demselben Code. Es gibt noch sehr viel mehr über Objekte zu lernen, dies sind jedoch die Grundlagen welche wir benötigen.
+
+ <br/>
 
 ### **API:**
 
-### **Command-Based Robot:**
-
-### **Projektarbeit WPILib: Motoren ansteuern**
+Ein application programming interface (API) ist eine Schnittstelle damit Computerprogramme untereinander kommunizieren können. Dahinter liegt code welche uns unter anderem mithilfe von Klassen und Funktionen bereitgestellt wird damit gewisse Schritte vereinfacht für den Anwender. Diese Schnittstellen sind meist gut Dokumentieret, so dass der Anwender kein Verständniss für den zugrundeliegenden Programmcode benötigt. Es ist demnacht nicht relevant zu wissen wie der bereitgestellte Code funktioniert, sondern nur was er macht und was er zum funktionieren benötigt.
 
 <br/>
 
-## **Session 3**
+### **WPILib:**
+
+Wir schreiben den Code für den Roboter nicht von Grund auf selbst und vor allem auch nicht jedes Jahr komplett neu. Denn uns wird von FIRST und all den Partnern eine grosse API bereitgestellt, so dass wir uns auf die Saison konzentrieren können und nicht viel Zeit damit verbringen müssen um Code für grundlegende Funktionen wie Motoren zu schreiben. Wir können demnach mit sehr wenig Code einen Motor zum Drehen bringen. Ihr könnt die WPILib API von FIRST [hier](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/index.html) öffnen und euch einen Überblick über alle bereitgestellten Funktionen verschaffen. Es ist überwältigend. Demnach ist es wichtig zu lernen wie man mit einer API arbeiten kann um effizienter zu Programmieren.
+
+Die WPILib API bietet uns zudem eine Datei ```Robot.java```, in der sich ein Robot init und ein Robot Periodic befindet. Wir kennen dies nun aus dem Arudino Vorkurs als Setup und Loop Funktionen oder von der Session 1 als Setup und Draw Funktionen. Robot init wir einmal aufgerufen, sobald wir den Roboter einschalten. Anschiessend wird Robot periodic in einer Endlosschleife aufgerufen bis der Roboter abstürtzt oder der Strom gezogen wird.
+
+<br/>
+
+### **Projektarbeit WPILib: Motoren ansteuern**
+
+1. Versucht in der WPILib API informationen über unseren verwendeten Motor zu finden. 
+2. Erstellt ein Objekt des Motors
+3. Verwendet das Objekt um den Motor anzusteuern
+
+4. Versucht ebenfalls mit der API etwas über die Ansteuerung mit einem Joystick zu erfahren
+5. Steuert den Motor mit dem Joystick
+
+<br/>
+
+### **Command-Based Robot:**
+
+Mit nur wenig Funktionalität wird das Programm bereits sehr unübersichtlich. Dies passiert immer dann, wenn wir Spaghetticode schreiben. Es gibt nun verschiedene Möglichkeiten das ganze etwas übersichtlicher zu gestalten. Kontraintuitiv muss ich gestehen - wird das ganze erst komplizierter um dann einfacher zu sein. Wir verwenden im Robotics den Command-Based Robot Ansatz. Jede Aufgabe des Roboters wird in ein Subsystem aufgeteilt. Kletter, Fahren, Werfen, Sammen, usw. Jedes mal wenn wir nun etwas in einem Subsystem ausführen möchten - als beispiel einen Ball sammeln - führen wir ein Kommando aus. Daher kommt auch der Name. Jeglich Interaktion mit dem Roboter löst Kommandos aus, welche wiederum eine Funktion des Subsystems aktivieren.
+
+<br/>
+
+### **Optionale Projektarbeit WPILib: Commands und Subsysteme**
+
+Für die schnellen kann in dieser Projektarbeit das Programmieren mit Commands und Subsystemen geübt werden. Dabei steht im Vordergrund die Konzept idee der Klassen nochmals zu repetieren und die Vorteile des Command-Based-Robot Ansatz zu verstehen.
+
+1. Erstellt ein Subsystem für das Testbrett / den Drive des Roboters
+2. Versucht einen Command zu erstellen um eine Funktion im Subsystem bei Knopfdruck auszulösen
+
+<br/>
+
+<!-- ## **Session 3**
 
 ### **Git:**
 
